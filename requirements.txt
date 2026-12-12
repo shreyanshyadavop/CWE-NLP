@@ -1,0 +1,15 @@
+# Core Dashboard (UI Preview Mode runs with just these)
+streamlit>=1.38.0
+numpy>=1.26.0
+pandas>=2.1.0
+
+# Classical ML Models (TF-IDF + Linear SVM + Logistic Regression)
+scikit-learn>=1.4.0
+joblib>=1.3.0
+
+# Transformer Models (CySecBERT + DistilBERT)
+torch>=2.2.0
+transformers>=4.40.0
+
+# Deep Learning Model (GRU - Keras/TensorFlow)
+tensorflow>=2.16.0
